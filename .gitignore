@@ -1,0 +1,13 @@
+# Local build outputs and play-test artifacts
+BepInEx/
+*.dll
+*.pdb
+*.log
+*.user
+.vs/
+bin/
+obj/
+*.rfc
+*.rtc
+*.rfl
+Thumbs.db
