@@ -1,0 +1,8 @@
+[img]https://raw.githubusercontent.com/yuriyuri-unoffical/RavenfieldMotionFix/main/docs/comparison.gif[/img]
+
+[b]实机对比　OFF 关闭 ｜ ON 开启[/b]
+同一架 BO 105、同一名 AI 步兵，各取同局相邻时段。24 FPS 采集，半速播放。下方曲线是每帧移动的厘米数，步兵出现负值时就是在往回走。
+
+[b]需要 BepInEx 5[/b]　退出游戏后，将压缩包里的 BepInEx 文件夹合并到 Ravenfield 游戏目录。已装旧版的请先移出旧 DLL，只保留一份。仅订阅工坊条目不会加载此 DLL。
+
+[url=https://github.com/yuriyuri-unoffical/RavenfieldMotionFix]GitHub · GPL-3.0 源码、下载及说明[/url]
